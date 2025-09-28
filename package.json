@@ -1,0 +1,21 @@
+{
+  "name": "recall-agent-starter",
+  "version": "0.1.0",
+  "description": "Starter agent using Recall Network agent-toolkit + OpenAI",
+  "main": "dist/index.js",
+  "scripts": {
+    "start": "ts-node src/index.ts",
+    "build": "tsc",
+    "prepare": "npm run build"
+  },
+  "dependencies": {
+    "@recallnet/agent-toolkit": "^0.1.0",
+    "dotenv": "^16.0.0",
+    "node-fetch": "^3.0.0",
+    "openai": "^4.0.0"
+  },
+  "devDependencies": {
+    "ts-node": "^10.9.0",
+    "typescript": "^5.0.0"
+  }
+}
